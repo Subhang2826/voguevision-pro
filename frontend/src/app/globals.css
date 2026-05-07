@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+body {
+  background: #f0f0f0;
+  color: #1c1d21;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06), 0 1px 3px rgba(0,0,0,0.03);
+}
+
+/* Alias kept for compatibility while pages are migrated */
+.glass {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06), 0 1px 3px rgba(0,0,0,0.03);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #0073EA, #00C875);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glow {
+  box-shadow: 0 4px 20px rgba(0, 115, 234, 0.08);
+}
+
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ── Dark Mode ─────────────────────────────────────────────────────────────── */
+html.dark-mode {
+  color-scheme: dark;
+}
+
+html.dark-mode body {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+html.dark-mode .card,
+html.dark-mode .glass {
+  background: #1e293b;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+html.dark-mode nav {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+/* Backgrounds */
+html.dark-mode .bg-white          { background-color: #1e293b !important; }
+html.dark-mode .bg-gray-50        { background-color: #1e293b !important; }
+html.dark-mode .bg-gray-100       { background-color: #334155 !important; }
+html.dark-mode .bg-gray-200       { background-color: #475569 !important; }
+html.dark-mode .bg-\[\#f0f0f0\]   { background-color: #0f172a !important; }
+
+/* Text */
+html.dark-mode .text-gray-800,
+html.dark-mode .text-\[\#1c1d21\] { color: #f1f5f9 !important; }
+html.dark-mode .text-gray-700,
+html.dark-mode .text-\[\#323338\] { color: #e2e8f0 !important; }
+html.dark-mode .text-gray-600,
+html.dark-mode .text-\[\#676879\] { color: #94a3b8 !important; }
+html.dark-mode .text-gray-500     { color: #94a3b8 !important; }
+html.dark-mode .text-gray-400     { color: #64748b !important; }
+
+/* Borders */
+html.dark-mode .border-gray-100   { border-color: #334155 !important; }
+html.dark-mode .border-gray-200   { border-color: #475569 !important; }
+html.dark-mode .divide-gray-50 > * + * { border-color: #334155 !important; }
+
+/* Hover states */
+html.dark-mode .hover\:bg-gray-50:hover  { background-color: #334155 !important; }
+html.dark-mode .hover\:bg-gray-100:hover { background-color: #475569 !important; }
+html.dark-mode .hover\:bg-gray-200:hover { background-color: #64748b !important; }
+
+/* Table rows */
+html.dark-mode tr:hover { background-color: #334155 !important; }
+
+/* Inputs */
+html.dark-mode input,
+html.dark-mode textarea {
+  color: #f1f5f9 !important;
+}
+
+/* Nav active pill */
+html.dark-mode .bg-\[\#1c1d21\] { background-color: #f1f5f9 !important; }
+html.dark-mode .bg-\[\#1c1d21\].text-white { color: #0f172a !important; }
+
+/* Notification / settings panel */
+html.dark-mode .bg-white.rounded-2xl {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+}
